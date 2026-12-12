@@ -3,7 +3,7 @@ self.__BUILD_MANIFEST = {
     "afterFiles": [],
     "beforeFiles": [
       {
-        "source": "/gh/ziko-freedom/zk-static@web-v0.1.0-rc.13/_next/:path+",
+        "source": "/gh/ziko-freedom/zk-static@web-v0.1.0-rc.14/_next/:path+",
         "destination": "/_next/:path+"
       },
       {
